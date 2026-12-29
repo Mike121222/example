@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Контакты — Кофейня «Тёплое Зерно»</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="header">
+    <div class="container header__inner">
+      <a href="index.html" class="logo">
+        <span class="logo__icon">☕</span>
+        Тёплое Зерно
+      </a>
+      <button class="burger" aria-label="Открыть меню">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav">
+        <a href="index.html">Главная</a>
+        <a href="menu.html">Меню</a>
+        <a href="about.html">О нас</a>
+        <a href="contacts.html">Контакты</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="container">
+        <h1 class="section__title">Свяжитесь с нами</h1>
+        <p class="section__subtitle">
+          Позвоните, напишите или просто заходите на чашку кофе — мы всегда рады.
+        </p>
+
+        <div class="contacts-grid">
+          <div class="contact-card">
+            <h3>📞 Телефон</h3>
+            <p class="big"><a data-contact="phone" href="#"></a></p>
+            <p>Звоните, если хотите забронировать столик или заказать кофе навынос заранее.</p>
+            <p class="hint">Номер генерируется случайно при каждом обновлении страницы.</p>
+          </div>
+
+          <div class="contact-card">
+            <h3>✉️ Почта</h3>
+            <p class="big"><a data-contact="email" href="#"></a></p>
+            <p>Пишите по вопросам сотрудничества, банкеты и отзывах — отвечаем в течение дня.</p>
+            <p class="hint">Адрес почты тоже случайный — это демо-сайт.</p>
+          </div>
+
+          <div class="contact-card">
+            <h3>📍 Адрес</h3>
+            <p class="big">г. Москва, ул. Тёплая, д. 12</p>
+            <p>Вход со стороны двора, под вывеской с тёплым светильником. 5 минут от метро.</p>
+          </div>
+
+          <div class="contact-card">
+            <h3>🕗 Часы работы</h3>
+            <p class="big">Пн–Пт: 8:00–22:00</p>
+            <p>Сб–Вс: 9:00–23:00. В праздники работаем по сокращённому расписанию.</p>
+          </div>
+        </div>
+
+        <div class="contact-card" style="margin-top:26px;">
+          <h3>💬 Напишите нам</h3>
+          <form class="contact-form" id="contact-form">
+            <input type="text" name="name" placeholder="Ваше имя" required>
+            <input type="email" name="email" placeholder="Ваша почта" required>
+            <textarea name="message" rows="4" placeholder="Сообщение…" required></textarea>
+            <button type="submit" class="btn btn--primary">Отправить</button>
+            <div class="form-note" id="form-note">
+              Спасибо! Сообщение получено (это демо — настоящая отправка не настроена).
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__inner">
+        <div>
+          <h4>Кофейня «Тёплое Зерно»</h4>
+          <p>Уютная кофейня в центре города. Варим кофе с любовью с 2016 года.</p>
+        </div>
+        <div>
+          <h4>Контакты</h4>
+          <p>Телефон: <a data-contact="phone" href="#"></a></p>
+          <p>Почта: <a data-contact="email" href="#"></a></p>
+          <p>г. Москва, ул. Тёплая, д. 12</p>
+        </div>
+        <div>
+          <h4>Часы работы</h4>
+          <p>Пн–Пт: 8:00–22:00</p>
+          <p>Сб–Вс: 9:00–23:00</p>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        © <span id="year"></span> Кофейня «Тёплое Зерно». Все права защищены.
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/contacts.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

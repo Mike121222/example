@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>О нас — Кофейня «Тёплое Зерно»</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="header">
+    <div class="container header__inner">
+      <a href="index.html" class="logo">
+        <span class="logo__icon">☕</span>
+        Тёплое Зерно
+      </a>
+      <button class="burger" aria-label="Открыть меню">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav">
+        <a href="index.html">Главная</a>
+        <a href="menu.html">Меню</a>
+        <a href="about.html">О нас</a>
+        <a href="contacts.html">Контакты</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="about-hero">
+      <div class="container">
+        <h1>О нашей кофейне</h1>
+        <p>
+          «Тёплое Зерно» началось с одной кофемашины, двух бариста и мечты
+          о месте, куда хочется возвращаться. Сейчас это — любимая кофейня квартала.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container about-text">
+        <div>
+          <h2 style="margin-bottom:16px;">Наша история</h2>
+          <p>
+            В <strong>2016 году</strong> мы открылись в маленьком дворике на ул. Тёплой.
+            Нас было столько, что сначала гости помещались только у окна.
+          </p>
+          <p>
+            Сегодня мы обжариваем зерно сами, печём десерты каждое утро и знаем
+            по имени постоянных гостей. Но самое главное не изменилось:
+            <strong>каждая чашка варится с заботой</strong>.
+          </p>
+          <p>
+            У нас можно работать с ноутбуком до вечера, встречаться с друзьями,
+            брать кофе с собой или просто зайти греться зимой с капучино и булочкой.
+          </p>
+        </div>
+        <div class="about-photo">🏡☕</div>
+      </div>
+    </section>
+
+    <section class="section section--tinted">
+      <div class="container">
+        <h2 class="section__title">Немного цифр</h2>
+        <p class="section__subtitle">Чем мы гордимся</p>
+        <div class="stats">
+          <div class="stat">
+            <div class="stat__num">9 лет</div>
+            <div class="stat__label">варим кофе гостям</div>
+          </div>
+          <div class="stat">
+            <div class="stat__num">30+</div>
+            <div class="stat__label">позиций в меню</div>
+          </div>
+          <div class="stat">
+            <div class="stat__num">1200</div>
+            <div class="stat__label">чашек в день</div>
+          </div>
+          <div class="stat">
+            <div class="stat__num">100%</div>
+            <div class="stat__label">спешелити-зерно</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container" style="text-align:center;">
+        <h2 class="section__title">Приходите на чашку</h2>
+        <p class="section__subtitle">Первый латте в гостях у нас — за счёт кофейни ☕</p>
+        <a href="menu.html" class="btn btn--primary">Посмотреть меню</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__inner">
+        <div>
+          <h4>Кофейня «Тёплое Зерно»</h4>
+          <p>Уютная кофейня в центре города. Варим кофе с любовью с 2016 года.</p>
+        </div>
+        <div>
+          <h4>Контакты</h4>
+          <p>Телефон: <a data-contact="phone" href="#"></a></p>
+          <p>Почта: <a data-contact="email" href="#"></a></p>
+          <p>г. Москва, ул. Тёплая, д. 12</p>
+        </div>
+        <div>
+          <h4>Часы работы</h4>
+          <p>Пн–Пт: 8:00–22:00</p>
+          <p>Сб–Вс: 9:00–23:00</p>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        © <span id="year"></span> Кофейня «Тёплое Зерно». Все права защищены.
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/contacts.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

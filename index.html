@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Кофейня «Тёплое Зерно» — главная</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="header">
+    <div class="container header__inner">
+      <a href="index.html" class="logo">
+        <span class="logo__icon">☕</span>
+        Тёплое Зерно
+      </a>
+      <button class="burger" aria-label="Открыть меню">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav">
+        <a href="index.html">Главная</a>
+        <a href="menu.html">Меню</a>
+        <a href="about.html">О нас</a>
+        <a href="contacts.html">Контакты</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero__inner">
+        <div>
+          <h1>Кофе, который согревает даже в самый холодный день</h1>
+          <p>
+            Уютная кофейня в самом центре города. Свежеобжаренное зерно,
+            авторские напитки и десерты, приготовленные по домашним рецептам.
+          </p>
+          <div class="hero__actions">
+            <a href="menu.html" class="btn btn--primary">Смотреть меню</a>
+            <a href="contacts.html" class="btn btn--ghost">Как нас найти</a>
+          </div>
+        </div>
+        <div class="hero__cup">☕</div>
+      </div>
+    </section>
+
+    <!-- Почему мы -->
+    <section class="section">
+      <div class="container">
+        <h2 class="section__title">Почему у нас так вкусно</h2>
+        <p class="section__subtitle">Три причины заглянуть к нам на чашку кофе</p>
+        <div class="cards">
+          <div class="card">
+            <div class="card__icon">🌱</div>
+            <h3>Свежая обжарка</h3>
+            <p>Зерно обжариваем небольшими партиями каждую неделю и храним не дольше двух недель.</p>
+          </div>
+          <div class="card">
+            <div class="card__icon">🥐</div>
+            <h3>Десерты своей кондитерской</h3>
+            <p>Круассаны, пироги и чизкейки готовим утром — к открытию всё всегда свежее.</p>
+          </div>
+          <div class="card">
+            <div class="card__icon">🏡</div>
+            <h3>Атмосфера дома</h3>
+            <p>Тёплый свет, мягкий плед, музыка потише и бариста, которые помнят ваш заказ.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Хиты меню -->
+    <section class="section section--tinted">
+      <div class="container">
+        <h2 class="section__title">Наши хиты</h2>
+        <p class="section__subtitle">То, за чем к нам возвращаются</p>
+        <div class="menu-grid" id="popular-grid"></div>
+        <p style="text-align:center; margin-top:32px;">
+          <a href="menu.html" class="btn btn--primary">Всё меню — 30 позиций</a>
+        </p>
+      </div>
+    </section>
+
+    <!-- Часы работы -->
+    <section class="section">
+      <div class="container">
+        <h2 class="section__title">Мы всегда рядом</h2>
+        <p class="section__subtitle">Часы работы нашей кофейни</p>
+        <div class="hours">
+          <div class="hours__item">
+            <strong>Понедельник — Пятница</strong>
+            8:00 — 22:00
+          </div>
+          <div class="hours__item">
+            <strong>Суббота — Воскресенье</strong>
+            9:00 — 23:00
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__inner">
+        <div>
+          <h4>Кофейня «Тёплое Зерно»</h4>
+          <p>Уютная кофейня в центре города. Варим кофе с любовью с 2016 года.</p>
+        </div>
+        <div>
+          <h4>Контакты</h4>
+          <p>Телефон: <a data-contact="phone" href="#"></a></p>
+          <p>Почта: <a data-contact="email" href="#"></a></p>
+          <p>г. Москва, ул. Тёплая, д. 12</p>
+        </div>
+        <div>
+          <h4>Часы работы</h4>
+          <p>Пн–Пт: 8:00–22:00</p>
+          <p>Сб–Вс: 9:00–23:00</p>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        © <span id="year"></span> Кофейня «Тёплое Зерно». Все права защищены.
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/contacts.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
